@@ -1,0 +1,5 @@
+prenom = input("prenom : ")
+age = int(input("age :"))
+print(prenom)
+print(age)
+print(f"Bonjour {prenom}, tu as {age} ans")
