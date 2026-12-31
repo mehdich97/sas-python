@@ -33,3 +33,9 @@ while n <= 3:
    n= input("enter un message:")
    if n == "stop":
        break"""
+
+n = 0
+n += 1
+n += 1
+print(n)
+
